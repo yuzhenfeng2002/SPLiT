@@ -1,0 +1,6 @@
+start_hour,end_hour,price_yuan_per_kwh,price_tier_name
+0,8,0.21,off-peak
+8,10,0.55,shoulder
+10,14,0.94,peak
+14,19,0.55,shoulder
+19,24,0.94,peak

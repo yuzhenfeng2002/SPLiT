@@ -1,0 +1,4 @@
+shift_name,start_hour,end_hour
+shift_00_08,0,8
+shift_08_16,8,16
+shift_16_24,16,24
